@@ -1,0 +1,541 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    background: #101010;
+    color: #dedede;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+h1, h2, h3, h4 {
+    color: #fff;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+    text-shadow: none;
+}
+
+/* NAVIGATION */
+
+nav {
+    width: 100%;
+    min-height: 70px;
+    padding: 14px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: #101010;
+}
+
+.logo {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #449aff;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #999;
+    font-size: 12px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #fff;
+}
+
+.nav-github {
+    padding: 8px 14px;
+}
+
+/* BUTTONS */
+
+.button-primary,
+.button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 11px 20px;
+    border-radius: 0;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    transition: 0.25s;
+    cursor: pointer;
+}
+
+.button-primary {
+    color: #fff;
+    background: linear-gradient(135deg, #2589ff, #1264e8);
+    border: 1px solid #55aaff;
+    box-shadow: 0 0 16px rgba(37, 137, 255, 0.15);
+}
+
+.button-primary:hover {
+    background: linear-gradient(135deg, #55aaff, #2589ff);
+    box-shadow: 0 0 24px rgba(37, 137, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+.button-secondary {
+    color: #dedede;
+    background: transparent;
+    border: 1px solid #444;
+}
+
+.button-secondary:hover {
+    color: #fff;
+    border-color: #449aff;
+}
+
+/* HERO */
+
+.hero {
+    width: 100%;
+    max-width: 1440px;
+    min-height: 590px;
+    margin: auto;
+    padding: 75px 7%;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 550px;
+    min-width: 0;
+}
+
+.hero-label {
+    color: #999;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    color: #fff;
+    font-size: clamp(42px, 4.5vw, 58px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    max-width: 460px;
+    color: #999;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-image {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    object-fit: contain;
+}
+
+.hero-bottom {
+    display: none;
+}
+
+/* SECTIONS */
+
+.section {
+    width: 100%;
+    max-width: 1440px;
+    margin: auto;
+    padding: 75px 7%;
+}
+
+.section-label {
+    color: #449aff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.section-heading {
+    color: #fff;
+    font-size: clamp(30px, 3.5vw, 40px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    margin-bottom: 32px;
+}
+
+/* ABOUT */
+
+.about-content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 35px 45px;
+}
+
+.about-text {
+    min-width: 0;
+}
+
+.about-text p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.info-card {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 8px;
+}
+
+.info-card > div {
+    min-width: 0;
+    padding: 23px;
+    background: #171717;
+}
+
+.info-card h3 {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    color: #999;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* APPLICATIONS */
+
+.application-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.application-list details {
+    background: #171717;
+    padding: 0 22px;
+}
+
+.application-list summary {
+    position: relative;
+    padding: 20px 35px 20px 0;
+    color: #dedede;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    cursor: pointer;
+    list-style: none;
+}
+
+.application-list summary::-webkit-details-marker {
+    display: none;
+}
+
+.application-list summary::after {
+    content: '+';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #449aff;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.application-list details[open] summary::after {
+    content: '−';
+}
+
+.application-list summary:hover {
+    color: #449aff;
+}
+
+.application-list details p {
+    max-width: 760px;
+    padding: 0 30px 22px 0;
+    color: #999;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* ADVANTAGES */
+
+.advantages {
+    max-width: none;
+    background: #141414;
+}
+
+.advantages .section-heading,
+.advantages .advantages-grid {
+    max-width: 1240px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.advantage-card {
+    min-width: 0;
+    min-height: 175px;
+    padding: 25px 22px;
+    background: #191919;
+    transition: background 0.2s;
+}
+
+.advantage-card:hover {
+    background: #202020;
+}
+
+.advantage-card h3 {
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.advantage-card p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* FINAL SECTION */
+
+.final-section {
+    width: 100%;
+    max-width: 1440px;
+    margin: auto;
+    padding: 85px 7%;
+    text-align: center;
+}
+
+.final-section h2 {
+    color: #fff;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 700;
+    letter-spacing: -1.3px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.final-section p {
+    max-width: 550px;
+    margin: 0 auto 28px;
+    color: #999;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* FOOTER */
+
+footer {
+    width: 100%;
+    padding: 25px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+footer p {
+    color: #777;
+    font-size: 11px;
+}
+
+footer .logo {
+    font-size: 16px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding-top: 70px;
+        padding-bottom: 60px;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        max-width: 550px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .advantages-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    nav {
+        padding: 18px 6%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 60px 6%;
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+        letter-spacing: -1.5px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .section-heading {
+        font-size: 30px;
+        margin-bottom: 25px;
+    }
+
+    .info-card {
+        grid-column: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .application-list details {
+        padding: 0 17px;
+    }
+
+    .advantages-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .advantage-card {
+        min-height: auto;
+    }
+
+    .final-section {
+        padding: 65px 6%;
+    }
+
+    footer {
+        padding: 25px 6%;
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 380px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .button-primary,
+    .button-secondary {
+        width: 100%;
+    }
+}
